@@ -1,0 +1,7 @@
+{"type":"user","message":{"role":"user","content":"학습 노트 앱 만들어 줘"}}
+{"type":"assistant","message":{"role":"assistant","content":[{"type":"text","text":"Next.js + Supabase로 만들게요"}]}}
+{"type":"user","message":{"role":"user","content":"노트 저장하면 이메일 알림 보내 줘. 키는 AKIAIOSFODNN7EXAMPLE"}}
+{"type":"assistant","message":{"role":"assistant","content":[{"type":"text","text":"저장과 발송을 나누려고 SQS를 거쳐 보낼게요"},{"type":"tool_use","name":"Edit","input":{"file_path":"app/api/notes/route.ts"}}]}}
+{"type":"user","message":{"role":"user","content":[{"type":"tool_result","tool_use_id":"t1","content":"ok"}]}}
+this line is broken json
+{"type":"assistant","message":{"role":"assistant","content":[{"type":"tool_use","name":"Bash","input":{"command":"npx cdk deploy"}},{"type":"text","text":"SQS, Lambda, DLQ를 추가했어요"}]}}
