@@ -71,7 +71,9 @@ def send_remote(record: dict) -> None:
 
 def main() -> int:
     try:
-        hook_input = json.load(sys.stdin)
+        # Windows는 기본 인코딩이 cp932/cp949라서 한글이 깨질 수 있음 → UTF-8로 직접 읽기
+        raw = sys.stdin.buffer.read() if hasattr(sys.stdin, "buffer") else sys.stdin.read()
+        hook_input = json.loads(raw.decode("utf-8") if isinstance(raw, bytes) else raw)
         if hook_input.get("stop_hook_active"):
             return 0  # 훅이 다시 훅을 부르는 반복 방지
         record = build_record(hook_input)

@@ -5,7 +5,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python3 /ABSOLUTE/PATH/TO/learning-companion/hooks/stop_hook.py",
+            "command": "python C:/Users/YOUR_NAME/PycharmProjects/learning-companion/hooks/stop_hook.py",
             "timeout": 10
           }
         ]
